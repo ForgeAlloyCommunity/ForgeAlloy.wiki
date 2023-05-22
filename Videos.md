@@ -1,6 +1,6 @@
-| Directory | Previous | Next |
+| Directory | Home | Next |
 |---|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] | [[Complex Example]] |
+| [[Directory]] | [[Home]] | [[Complex Example]] |
 
 ---
 
@@ -8,6 +8,6 @@
 
 ---
 
-| Directory | Previous | Next |
+| Directory | Home | Next |
 |---|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] | [[Complex Example]] |
+| [[Directory]] | [[Home]] | [[Complex Example]] |
