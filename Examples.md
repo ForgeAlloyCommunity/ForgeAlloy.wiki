@@ -3,6 +3,8 @@
 | [[Directory]] | [[Chat Example]] |
 
 ---
+Examples have been provided to demonstrate how Alloy works.  
+**IMPORTANT:** Ensure you turn on Run in background in your project settings.
 
 ## [[Chat Example]]
 This is the most basic example and a great starting place for new developers to Forge Networking. It will go over a program for sending messages between 2 (or more) connected machines.
